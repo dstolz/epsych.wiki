@@ -1,1 +1,1 @@
-Welcome to the epsych wiki!
+Epsych is a toolbox for extending Tucker-Davis Technologies hardware and software for Matlab-in-the-loop behavior and/or electrophysiology
