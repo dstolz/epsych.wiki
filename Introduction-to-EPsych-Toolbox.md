@@ -14,3 +14,10 @@ This toolbox contains several GUIs designed to help the user to create, modify, 
 Since real-time, deterministic programming is extremely difficult or impossible using basic Matlab, all real-time (deterministic) events should take place in [RPvds](http://www.tdt.com/rpvdsex.html) circuits running on TDT hardware.  This includes stimulus generation, monitoring subject responses, timing of subject responses, triggering reward or punishment, etc.
 
 Aspects of the experiment which do not require *precise timing* can be accomplished in Matlab.  EPsych GUIs and code have been designed to perform as best as I know how under the limitations of Matlab running on Windows.  Parameterization of experiments, display of performance and other data, as well as programmatic selection of stimulus parameters and experimenter interaction can be done in Matlab.  
+
+### Computer Requirements
+
+Basic recommended system includes:
+- Windows 7 64-bit or newer (not yet fully tested on Windows 8.1 or 10)
+- Matlab 64-bit R2012b or newer (initially developed on R2012b and some incompatibilities may exist with earlier versions of Matlab)
+- Latest TDT drivers (v80 tested)
