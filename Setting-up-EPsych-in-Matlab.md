@@ -12,3 +12,11 @@ It is *not* recommended to manually add all subdirectories within the EPsych mai
 ### 2) Modifying the startup.m script
 If a file called `startup.m` is located on the default path (typically something similar to 'C:\Users\YourUserName\Documents'), then this code will run every time Matlab is started. It is recommended to add the above two lines of code to a custom `startup.m` script.  This way, EPsych will automatically check that the proper paths are set after an update.
 
+### 3) Test Setup
+In the Matlab command window, type the following and then hit the Enter key:
+
+    >> ep_LaunchPad
+
+If all of the steps above were done properly, a simple GUI should appear.
+
+![ep_LaunchPad GUI](https://github.com/dstolz/epsych/blob/master/.wiki_manual/GUIpics/EPsych_LaunchPad.png)
