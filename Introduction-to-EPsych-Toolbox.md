@@ -18,6 +18,7 @@ Aspects of the experiment which do not require *precise timing* can be accomplis
 ### Computer Requirements
 
 Basic recommended system includes:
+- Quad core or better with at least 4 GB RAM (faster and more is better)
 - Windows 7 64-bit or newer (not yet fully tested on Windows 8.1 or 10)
 - Matlab 64-bit R2012b or newer (initially developed on R2012b and some incompatibilities may exist with earlier versions of Matlab)
 - Latest TDT drivers (v80 tested)
